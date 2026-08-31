@@ -1,4 +1,4 @@
-## Hi there 👋,
+## Hi there 👋
 My name is Ene Vlad Andrei, im a student at LAB University of Applied Sciences in IIT.
 
 
