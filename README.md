@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi there 👋,
+My name is Ene Vlad Andrei, im a student at LAB University of Applied Sciences in IIT.
 
-<!--
-**andrethefloof/andrethefloof** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 I’m currently working on school related projects and work.
+- 🌱 I’m currently learning programming languages.
+- 👯 I’m looking to collaborate on future innovative researches.
+- 🤔 I’m looking for help with cameras.
+- 💬 Ask me about phones and tech :)!
+- 📫 How to reach me: anywhere.
+- 😄 Pronouns: He/Him
+- ⚡ Fun fact: meow 🐱
