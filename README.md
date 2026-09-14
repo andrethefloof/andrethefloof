@@ -1,5 +1,5 @@
 ## Hi there 👋
-My name is Ene Vlad Andrei, im a student at LAB University of Applied Sciences in IIT.
+My name is Ene Vlad Andrei, I'm a student at LAB University of Applied Sciences in IIT.
 
 
 
