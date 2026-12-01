@@ -1,5 +1,5 @@
 ## Hi there 👋
-Hello, my name is Vlad, I'm a student at LAB University of Applied Sciences.
+Hello, my name is Vlad Andrei, I'm a student at LAB University of Applied Sciences.
 
 My degree programme is Bachelor of Engineering, Industrial Information Technology.
 
