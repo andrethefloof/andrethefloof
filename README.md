@@ -1,12 +1,14 @@
 ## Hi there 👋
-My name is Ene Vlad Andrei, I'm a student at LAB University of Applied Sciences in IIT.
+Hello, my name is Vlad, I'm a student at LAB University of Applied Sciences.
+
+My degree programme is Bachelor of Engineering, Industrial Information Technology.
 
 
 
 - 🔭 I’m currently working on school related projects and work.
-- 🌱 I’m currently learning programming languages.
-- 👯 I’m looking to collaborate on future innovative researches.
-- 🤔 I’m looking for help with cameras.
+- 🌱 I’m currently learning how to code.
+- 👯 I’m looking to collaborate on future projects.
+- 🤔 I’m looking for help with Git commit messages.
 - 💬 Ask me about phones and tech :)!
 - 📫 How to reach me: anywhere.
 - 😄 Pronouns: He/Him
